@@ -10,7 +10,7 @@ export function main() {
 
         console.log("*****************************************************");
         console.log("                                                     ");       console.log("                                                     ");
-        console.log("                   VENDE DE TUDO                     ");
+        console.log("                  CASA DOS JOGOS                     ");
         console.log("                                                     ");
         console.log("*****************************************************");
         console.log("                                                     ");
