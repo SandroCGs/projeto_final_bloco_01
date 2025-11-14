@@ -10,5 +10,5 @@ export interface ProdutoRepository{
     deletarProduto(id: number): void;
 
     //Métodos da Classe
-    exibirDados(): void; 
+    //exibirDados(): void; 
 }
